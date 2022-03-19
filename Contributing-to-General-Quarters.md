@@ -1,6 +1,6 @@
 # How to contribute to General Quarters
 
-I hope General Quarters beocmes a Love2d community project open for anyone who wishes to contribute. It is a great way to get involved in to learn not only to code with the love2d framework, but also to get familiar and learn how the github process works. Come join - I don't bite. :)
+I hope General Quarters becomes a Love2d community project open for anyone who wishes to contribute. It is a great way to get involved in to learn not only to code with the love2d framework, but also to get familiar and learn how the GitHub process works. Come join - I don't bite. :)
 
 ## Bug reports
 The best way to help the team out is to play the game and submit any bugs to our [issue tracker](https://github.com/togfoxy/GeneralQuarters/issues). This is also the best place to submit ideas and suggestions.
